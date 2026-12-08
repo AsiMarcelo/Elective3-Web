@@ -78,7 +78,7 @@ composer --version
 ## Step 1: Clone the Repository Branch
 
 ```bash
-git clone https://github.com/AsiMarcelo/Elective3-Web.git
+git clone https://github.com/AsiMarcelo/Elective3-Web/blob/Local-running/README-setup.md
 cd Elective3-Web
 ```
 
@@ -86,7 +86,7 @@ Or, if you already have the folder:
 
 - Navigate to the project folder in your file explorer
 - Copy the file path
-- type "cd <file-path>" in the VS terminal 
+- type cd <file-path> in the VS terminal 
 
 
 ---
@@ -160,13 +160,13 @@ New-Item envi.env
 touch envi.env
 ```
 
-### 4.2 env.example
+### 4.2 .env.example
 
-Below is the `env.example` template. Copy the variable names into your local `envi.env` and fill in your own values from your Supabase project and Gemini API console.
+Below is the `.env.example` template. Copy the variable names into your local `envi.env` and fill in your own values from your Supabase project and Gemini API console.
 
 ```ini
 # ============================================
-# env.example — DO NOT COMMIT REAL VALUES
+# .env.example — DO NOT COMMIT REAL VALUES
 # ============================================
 
 # Database (Supabase PostgreSQL)
@@ -185,7 +185,7 @@ SUPABASE_URL=https://your-project-ref.supabase.co
 # - Never put it in client-side code (browser JavaScript).
 # - Never commit it to the repository.
 # - It belongs only in your local envi.env (gitignored) or your server's environment.
-# - In this repo, env.example lists it by name only; no value is stored here.
+# - In this repo, .env.example lists it by name only; no value is stored here.
 # ---
 # SUPABASE_SERVICE_ROLE_KEY=your-service-role-key
 
