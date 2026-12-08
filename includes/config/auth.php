@@ -6,9 +6,9 @@ function startAppSession(): void
         return;
     }
 
-    // ... (keep your existing session settings)
+    // Use system temp dir (works on Windows too — '/tmp' does not exist on Windows).
     ini_set('session.use_strict_mode', '1');
-    session_save_path('/tmp'); 
+    session_save_path(sys_get_temp_dir());
     session_set_cookie_params([
         'lifetime' => 0,
         'path' => '/',
