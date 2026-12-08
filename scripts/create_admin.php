@@ -4,7 +4,7 @@ if (PHP_SAPI !== 'cli') {
     exit('Not found.');
 }
 
-require_once __DIR__ . '/../config/database.php';
+require_once __DIR__ . '/../includes/config/database.php';
 
 function prompt(string $label): string
 {
